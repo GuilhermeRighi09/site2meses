@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você 💜</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Paleta Lilás */
+            --primary: #9b59b6;   /* Roxo/Lilás principal */
+            --secondary: #d2b4de; /* Lilás claro para detalhes */
+            --bg: #f4ecf7;        /* Fundo bem clarinho */
+            --text: #4a4a4a;      /* Texto cinza escuro para leitura */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--bg) 0%, #e8daef 100%);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            animation: fadeInDown 1.5s ease;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #7d6885;
+            margin-bottom: 30px;
+            animation: fadeInUp 1.5s ease;
+        }
+
+        .counter-box {
+            background: white;
+            padding: 25px 45px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(155, 89, 182, 0.2); /* Sombra lilás */
+            animation: scaleIn 1s ease 0.5s backwards;
+            text-align: center;
+            border: 1px solid var(--secondary);
+        }
+
+        #timer {
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 20px rgba(155, 89, 182, 0.1);
+            transition: transform 0.3s;
+            border-left: 5px solid var(--primary);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .date-highlight {
+            display: block;
+            text-align: center;
+            font-weight: bold;
+            color: #af7ac5;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .highlight-text {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .heart {
+            color: #9b59b6;
+            font-size: 1.5rem;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* Animações */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dois Meses de Nós</h1>
+        <p class="subtitle">Desde o dia em que meus dias ganharam mais cor.</p>
+        
+        <div class="counter-box">
+            <p style="margin:0; font-size: 0.9rem; color: #888;">Nossa história começou há:</p>
+            <div id="timer">Calculando...</div>
+        </div>
+        <br>
+        <span style="font-size: 3rem; animation: fadeInUp 2s infinite;">👇</span>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Como tudo começou</h2>
+            <span class="date-highlight">20 de Novembro de 2025</span>
+            <p>Há exatos dois meses, o calendário marcava apenas mais um dia comum para o mundo, mas para mim, foi o início de algo extraordinário. Naquele dia 20, nossos caminhos se cruzaram.</p>
+            <p>Não sabíamos o que o futuro guardava, mas hoje, olhando para trás, vejo que conhecer você foi o melhor presente que a vida poderia ter me dado.</p>
+        </div>
+
+        <div class="card">
+            <h2>Nosso Primeiro Encontro</h2>
+            <p>Eu lembro de cada detalhe daquele dia, mas o que ficou gravado na minha alma foi a sensação de te ver.</p>
+            <p class="highlight-text" style="font-size: 1.2rem; font-style: italic; text-align: center;">
+                "Quando meus olhos brilharam ao ver essa princesa..."
+            </p>
+            <p>Sério, você estava radiante. Naquele momento, o mundo ao redor pareceu ficar em silêncio e só você existia. Conversamos, rimos e o tempo voou, mas o momento decisivo foi um só:</p>
+            <p class="highlight-text" style="font-size: 1.2rem; font-style: italic; text-align: center;">
+                "...e quando você sorriu, eu apaixonei."
+            </p>
+            <p>Aquele sorriso iluminou tudo. Foi ali que eu tive a certeza de que não queria estar em nenhum outro lugar.</p>
+        </div>
+
+        <div class="card" style="background-color: #fcfaff; border: 2px solid #d2b4de;">
+            <h2>Para Você</h2>
+            <p>Ainda não temos um rótulo oficial, mas o que sinto é real e intenso. Esses 60 dias passaram rápido demais, porque é isso que acontece quando estamos felizes.</p>
+            <p>Obrigado por deixar meus dias mais leves e meu coração mais quentinho. Você é incrível em cada detalhe.</p>
+            <p style="text-align: center; font-weight: bold; margin-top: 30px; font-size: 1.2rem;">
+                Você é especial demais para mim. <span class="heart">💜</span>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        Feito pensando em cada detalhe seu. 
+    </footer>
+
+    <script>
+        // Data em que se conheceram: 20/11/2025
+        const startDate = new Date("2025-11-20T00:00:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const difference = now - startDate;
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("timer").innerHTML = 
+                `${days} dias, ${hours}h ${minutes}m ${seconds}s`;
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
